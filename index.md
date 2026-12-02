@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I'm studying mechanical engineering at Cornell with an expected graduation date of May 2029. I'm a member of the CU Autonomous Drone project team and plan to start undergraduate research next semester. I'm looking for an internship and a team to grow together with.
